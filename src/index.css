@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@fontsource/dancing-script";
+
+.font-script {
+  font-family: "Dancing Script", cursive;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
